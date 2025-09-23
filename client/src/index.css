@@ -75,6 +75,11 @@
 
 
  /* Container for 2-column layout */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 .page-container {
   display: flex;
   height: 100vh;

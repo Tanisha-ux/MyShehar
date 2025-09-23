@@ -45,7 +45,7 @@ function Login({ language }) {
         { email, password },
         { withCredentials: true }
       )
-      .then(() => navigate("/dashboard"))
+      .then(() => navigate("/landing"))
       .catch((err) => console.log(err));
   };
 
